@@ -326,7 +326,7 @@
       var o = {
         plan: WHOP_PLAN_ID, returnUrl: retour,
         onComplete: function(res){ if (moi === essai && res && res.result === 'payment') location.replace(retour); },
-        appearance: { theme: { appearance: 'light', accentColor: 'blue', grayColor: 'slate' }, variables: { '--color-background': 'transparent' },
+        appearance: { theme: { appearance: 'dark', accentColor: 'blue', grayColor: 'slate' }, variables: { '--color-background': 'transparent' },
           classes: { 'whop-Email': { display: 'none' }, 'whop-EmailSignedIn': { display: 'none' }, 'whop-EmailWelcome': { display: 'none' } } },
         metadata: { lead_id: lead.id, prenom: lead.prenom, whatsapp: lead.tel, email: lead.email }
       };
