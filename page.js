@@ -10,7 +10,9 @@
   /* ---------- Entrée gratuite (par défaut) ou payante (plan Whop réglé) ---------- */
   var PAYANT = !!WHOP_PLAN_ID;
   function texte(sel, t){ $$(sel).forEach(function(el){ el.textContent = t; }); }
-  texte('[data-prix]', PAYANT ? PRIX : '0 €');
+  texte('[data-prix]', PAYANT ? PRIX : '0 $');
+  var barre0 = (typeof PRIX_BARRE === 'string') ? PRIX_BARRE : '';
+  document.querySelectorAll('[data-prix-barre]').forEach(function(el){ if (barre0) el.textContent = barre0; else el.hidden = true; });
   if (PAYANT){
     texte('[data-bouton]', 'J\'accède au programme pour ' + PRIX);
     texte('[data-bouton-court]', 'J\'accède pour ' + PRIX);
@@ -324,7 +326,7 @@
       var o = {
         plan: WHOP_PLAN_ID, returnUrl: retour,
         onComplete: function(res){ if (moi === essai && res && res.result === 'payment') location.replace(retour); },
-        appearance: { theme: { appearance: 'dark', accentColor: 'blue', grayColor: 'slate' }, variables: { '--color-background': 'transparent' },
+        appearance: { theme: { appearance: 'light', accentColor: 'blue', grayColor: 'slate' }, variables: { '--color-background': 'transparent' },
           classes: { 'whop-Email': { display: 'none' }, 'whop-EmailSignedIn': { display: 'none' }, 'whop-EmailWelcome': { display: 'none' } } },
         metadata: { lead_id: lead.id, prenom: lead.prenom, whatsapp: lead.tel, email: lead.email }
       };

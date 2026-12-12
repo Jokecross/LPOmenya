@@ -4,7 +4,7 @@ Page statique sans build (HTML + CSS + JS), sur le modèle de nos pages clients.
 
 - `index.html` — la page ; `merci.html` — confirmation et réservation de l'appel ; `legal.html` — mentions
 - `reglages.js` — entrée gratuite ou payante, Supabase, vidéo, témoignages, pixels : **tout ce qui se règle est là**
-- `omenya.css` — charte (bleu nuit #00020F, bleu #0055FF, Geist + Instrument Serif italique + DM Sans, en local)
+- `omenya.css` — charte claire (fond blanc, cartes gris clair, bleu #0055FF en seul accent, Geist + Geist Mono en local), inspirée des templates Menoa et Bungee
 - `page.js` / `merci.js` — comportement
 
 Parcours : bouton → fenêtre (prénom, e-mail, WhatsApp, case) → lead enregistré dans Supabase →

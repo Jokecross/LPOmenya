@@ -9,7 +9,9 @@
    Whop et le prix. La fenêtre affiche alors le paiement avant merci.html.
    [À DÉCIDER avec Martin : gratuit ou payant, et à quel prix] */
 var WHOP_PLAN_ID = '';
-var PRIX = '0 €';
+var PRIX = '0 $';
+/* Prix barré affiché au-dessus du prix dans le bloc de l'offre. Laisser '' pour ne rien barrer. */
+var PRIX_BARRE = '3 500 $';
 
 /* Enregistrement des leads : table `leads` du projet Supabase du CRM Omenya.
    La clé anon est PUBLIQUE par conception (RLS : insertion seule).
