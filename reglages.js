@@ -1,0 +1,50 @@
+/* ============================================================
+   RÉGLAGES — Omenya Academy. Tout ce qui reste à brancher est ici.
+   Lu par index.html (la page), merci.html (la confirmation) et legal.html.
+   ============================================================ */
+
+/* L'entrée est GRATUITE par défaut : le formulaire enregistre le lead puis
+   envoie sur merci.html, où la personne réserve son appel.
+   Pour une entrée payante (comme L'Institut Digital) : renseigner le plan
+   Whop et le prix. La fenêtre affiche alors le paiement avant merci.html.
+   [À DÉCIDER avec Martin : gratuit ou payant, et à quel prix] */
+var WHOP_PLAN_ID = '';
+var PRIX = '0 €';
+
+/* Enregistrement des leads : table `leads` du projet Supabase du CRM Omenya.
+   La clé anon est PUBLIQUE par conception (RLS : insertion seule).
+   Jamais la clé service_role ici. Vide = le lead n'est pas enregistré
+   (la page marche quand même en démonstration) et la console le signale.
+   [À FOURNIR : projet Supabase d'Omenya, à créer] */
+var SUPABASE_URL      = '';
+var SUPABASE_ANON_KEY = '';
+
+/* Chaque lead part avec cette source. */
+var SOURCE = 'omenya';
+
+/* La vidéo de présentation et son image d'attente. Vide = la page affiche
+   la maquette de boutique à la place. `verticale: true` pour un 9:16.
+   Nouvelle vidéo = nouveau nom de fichier (cache de 7 jours).
+   [À FOURNIR : vidéo d'Anthony] */
+var VSL = { fichier: '', affiche: '', verticale: false };
+
+/* Témoignages : la page d'origine n'en contenait aucun de récupérable
+   (trois cadres vides). Vide = le bloc n'apparaît pas.
+   Un témoignage = { texte, nom, detail, image } ou { video, affiche, nom, detail }.
+   [À FOURNIR : témoignages réels, avec l'accord des élèves] */
+var TEMOIGNAGES = [];
+
+/* Pixels : vides = rien n'est chargé.
+   Meta : PageView, Lead à l'inscription (InitiateCheckout / Purchase si payant).
+   [À FOURNIR : ID du pixel Meta / TikTok] */
+var PIXELS = { meta: '', tiktok: '' };
+
+/* Pages légales. [À FOURNIR : contenu de legal.html] */
+var LIENS = { mentions: 'legal.html#mentions', cgv: 'legal.html#cgv', confidentialite: 'legal.html#confidentialite' };
+
+/* Page de confirmation après l'inscription (ou le paiement). */
+var URL_MERCI = 'merci.html';
+
+/* Vidéo de bienvenue sur merci.html (MP4, 16:9 ou 9:16). Vide = bloc masqué.
+   [À FOURNIR si souhaité] */
+var VIDEO_MERCI = '';
