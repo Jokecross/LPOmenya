@@ -17,9 +17,9 @@ var PRIX_BARRE = '3 500 $';
    La clé anon est PUBLIQUE par conception (RLS : insertion seule).
    Jamais la clé service_role ici. Vide = le lead n'est pas enregistré
    (la page marche quand même en démonstration) et la console le signale.
-   [À FOURNIR : projet Supabase d'Omenya, à créer] */
-var SUPABASE_URL      = '';
-var SUPABASE_ANON_KEY = '';
+   Projet Supabase « omenya-academy » (créé le 12/12/2026). */
+var SUPABASE_URL      = 'https://hlblgbdzkezvcxjvpkbk.supabase.co';
+var SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhsYmxnYmR6a2V6dmN4anZwa2JrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcxMTYyMDAsImV4cCI6MjExMjY5MjIwMH0.1fjKcG-oRYcLaJ6JB0YN-hdt48QjFWCEHQ0LT60foQU';
 
 /* Chaque lead part avec cette source. */
 var SOURCE = 'omenya';
