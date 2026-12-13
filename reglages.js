@@ -39,7 +39,7 @@ var TEMOIGNAGES = [];
 /* Pixels : vides = rien n'est chargé.
    Meta : PageView, Lead à l'inscription (InitiateCheckout / Purchase si payant).
    [À FOURNIR : ID du pixel Meta / TikTok] */
-var PIXELS = { meta: '', tiktok: '' };
+var PIXELS = { meta: '518342272244765', tiktok: '' };
 
 /* Pages légales. [À FOURNIR : contenu de legal.html] */
 var LIENS = { mentions: 'legal.html#mentions', cgv: 'legal.html#cgv', confidentialite: 'legal.html#confidentialite' };
