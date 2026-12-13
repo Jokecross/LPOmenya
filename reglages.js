@@ -28,7 +28,7 @@ var SOURCE = 'omenya';
    la maquette de boutique à la place. `verticale: true` pour un 9:16.
    Nouvelle vidéo = nouveau nom de fichier (cache de 7 jours).
    [À FOURNIR : vidéo d'Anthony] */
-var VSL = { fichier: '', affiche: '', verticale: false };
+var VSL = { fichier: 'videos/vsl-omenya.mp4', affiche: 'videos/vsl-omenya.jpg', verticale: true };
 
 /* Témoignages : la page d'origine n'en contenait aucun de récupérable
    (trois cadres vides). Vide = le bloc n'apparaît pas.
@@ -49,4 +49,4 @@ var URL_MERCI = 'merci.html';
 
 /* Vidéo de bienvenue sur merci.html (MP4, 16:9 ou 9:16). Vide = bloc masqué.
    [À FOURNIR si souhaité] */
-var VIDEO_MERCI = '';
+var VIDEO_MERCI = 'videos/confirmation-omenya.mp4';
