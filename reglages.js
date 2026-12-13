@@ -44,6 +44,11 @@ var PIXELS = { meta: '', tiktok: '' };
 /* Pages légales. [À FOURNIR : contenu de legal.html] */
 var LIENS = { mentions: 'legal.html#mentions', cgv: 'legal.html#cgv', confidentialite: 'legal.html#confidentialite' };
 
+/* Réservation d'un créneau sur merci.html. false (choix de Martin, 13/12/2026) :
+   pas de calendrier, la page annonce « on t'appelle dans les 10 minutes » et le
+   lead attend dans les Leads du jour du CRM. true = le calendrier des dispos revient. */
+var RESERVATION = false;
+
 /* Page de confirmation après l'inscription (ou le paiement). */
 var URL_MERCI = 'merci.html';
 

@@ -158,9 +158,17 @@
     }).catch(function(){ resa.hidden = true; });
   }
 
-  if (lead && SUPABASE_URL && SUPABASE_ANON_KEY) verifierEtat();
+  var AVEC_RESA = typeof RESERVATION === 'undefined' || !!RESERVATION;
+  if (!AVEC_RESA) resa.hidden = true;   // pas de calendrier : l'équipe appelle dans les 10 minutes
+  else if (lead && SUPABASE_URL && SUPABASE_ANON_KEY){
+    resa.hidden = false;
+    $('#m-titre').innerHTML = 'Dernière étape&nbsp;: ton appel.';
+    $('.m-note').innerHTML = 'Le jour de l\'appel, garde ton téléphone près de toi.<strong>Réponds, même si le numéro te semble inconnu. C\'est bien nous.</strong>';
+    verifierEtat();
+  }
   else {   // sans identifiant ou sans base : pas de calendrier, l'équipe recontacte
     resa.hidden = true;
+    $('#m-titre').innerHTML = 'Dernière étape&nbsp;: ton appel.';
     $('.m-note').innerHTML = 'Un membre de l\'équipe Omenya Academy va te contacter sur WhatsApp pour caler ton appel.<strong>Réponds, même si le numéro te semble inconnu. C\'est bien nous.</strong>';
   }
 
