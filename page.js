@@ -55,6 +55,11 @@
     if (garde && garde.t > Date.now() - 30 * 864e5) suivi = garde.v || {};
     var neuf = false;
     CLES.forEach(function(k){ var v = qs.get(k); if (v){ suivi[k] = v.slice(0, 200); neuf = true; } });
+    // Lien court : /insta, /snap, /meta-ads… vaut ?ref=insta (vercel.json sert la même page).
+    var court = location.pathname.match(/^\/([A-Za-z0-9_-]{1,40})\/?$/);
+    if (!qs.get('ref') && court && !/^(index|merci|legal)$/i.test(court[1])){
+      suivi.ref = court[1].toLowerCase(); delete suivi.utm_source; neuf = true;
+    }
     if (neuf) localStorage.setItem('omenya_suivi', JSON.stringify({ t: Date.now(), v: suivi }));
   } catch(e){}
 
