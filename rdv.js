@@ -116,6 +116,7 @@
   function montrerFait(debut, prenom, id){
     var d = new Date(debut), f = new Date(d.getTime() + duree * 60000);
     $('#statut').className = 'pilule ok'; $('#statut').textContent = 'Appel réservé';
+    $('#rdv-titre').innerHTML = 'C\'est réservé. <span class="i">À très vite.</span>';
     $('#rdv-intro').textContent = 'C\'est noté. On t\'appelle sur WhatsApp à l\'heure prévue.';
     $('#resa-quand').textContent = majuscule(fmt(d, { weekday: 'long', day: 'numeric', month: 'long' })) + ' à ' + heure(d);
     $('#resa-avec').textContent = (prenom ? 'Avec ' + prenom + ', de l\'équipe Omenya Academy' : 'Avec un membre de l\'équipe Omenya Academy') + ' · ' + duree + ' min · à ton heure locale';
