@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Omenya Academy — Réserve ton appel</title>
+<meta name="description" content="Choisis le créneau qui t'arrange : un membre de l'équipe Omenya Academy t'appelle sur WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#00020F">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/omenya.css">
+<script>document.documentElement.classList.add('js')</script>
+<script>window.va = window.va || function(){ (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="m">
+<div class="page">
+<div class="w">
+
+<div class="nav">
+  <img class="logo" src="/img/logo-omenya.svg" alt="Omenya Academy" width="92" height="40">
+  <div class="pastille"><i></i>Équipe en ligne</div>
+</div>
+
+<header class="m-hero">
+  <span class="pilule" id="statut">Appel de lancement</span>
+  <h1 class="d">Réserve <span class="i">ton appel.</span></h1>
+  <p class="m-note" id="rdv-intro">Choisis le moment qui t'arrange le mieux. Un membre de l'équipe Omenya Academy t'appelle sur WhatsApp, fait le point avec toi et active ton accès au programme.</p>
+
+  <div class="resa" id="resa">
+    <div class="resa-in">
+      <form class="resa-choix" id="resa-choix" novalidate>
+        <small class="resa-sur">Étape 1 · Ton créneau</small>
+        <p class="resa-sous">Appel de <span id="resa-duree">30</span> min, sur WhatsApp.</p>
+        <div class="resa-jours" id="resa-jours" role="tablist" aria-label="Jour de l'appel"></div>
+        <div class="resa-heures" id="resa-heures" aria-label="Heure de l'appel"></div>
+        <p class="resa-tz" id="resa-tz"></p>
+
+        <div class="rdv-coord" id="rdv-coord">
+          <small class="resa-sur">Étape 2 · Tes coordonnées</small>
+          <div class="champ"><label for="f-prenom">Prénom</label><input type="text" id="f-prenom" name="prenom" placeholder="Ton prénom" autocomplete="given-name" required><div class="erreur">Indique ton prénom</div></div>
+          <div class="champ"><label for="f-email">Adresse e-mail</label><input type="email" id="f-email" name="email" placeholder="ton@email.com" autocomplete="email" required><div class="erreur">Indique une adresse e-mail valide</div></div>
+          <div class="champ"><label for="f-tel">Numéro WhatsApp</label>
+            <div class="tel"><select id="f-indicatif" aria-label="Indicatif du pays"></select><input type="tel" id="f-tel" name="telephone" placeholder="6 12 34 56 78" autocomplete="tel-national" inputmode="tel" required></div>
+            <div class="aide" id="f-indicatif-aide"></div><div class="erreur">Indique ton numéro WhatsApp</div></div>
+          <div class="champ"><label class="case"><input type="checkbox" id="f-confirme"><span>Je confirme que mon numéro WhatsApp est correct et j'accepte d'être contacté par l'équipe d'Omenya Academy au sujet du programme. <a href="/legal#confidentialite" target="_blank" rel="noopener">Confidentialité</a></span></label><div class="erreur">Coche la case pour continuer</div></div>
+        </div>
+
+        <button type="submit" class="btn resa-ok" id="resa-ok" disabled><span>Choisis un créneau</span></button>
+        <p class="resa-msg" id="resa-msg" role="status" aria-live="polite">Chargement des créneaux…</p>
+      </form>
+      <div class="resa-fait" id="resa-fait" hidden>
+        <div class="resa-coche"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#00020F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
+        <small class="resa-sur">Ton appel est réservé</small>
+        <b class="resa-quand" id="resa-quand"></b>
+        <p class="resa-avec" id="resa-avec"></p>
+        <div class="resa-agenda"><a href="#" id="resa-ics" download="appel-omenya-academy.ics">Ajouter à mon agenda</a><a href="#" id="resa-google" target="_blank" rel="noopener">Google Agenda</a></div>
+      </div>
+    </div>
+  </div>
+
+  <p class="m-note">Le jour de l'appel, garde ton téléphone près de toi.<strong>Réponds, même si le numéro te semble inconnu. C'est bien nous.</strong></p>
+</header>
+
+<footer class="m-pied"><img src="/img/logo-omenya.svg" alt="Omenya Academy" width="69" height="30"><span>© 2026 Omenya Academy · <a href="/legal#mentions">Mentions légales</a> · <a href="/legal#confidentialite">Confidentialité</a></span></footer>
+</div>
+</div>
+
+<script src="/reglages.js"></script>
+<script src="/rdv.js"></script>
+</body>
+</html>
