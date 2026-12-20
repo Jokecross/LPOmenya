@@ -2,7 +2,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/rdv/:code([A-Za-z0-9_-]{1,40})", "destination": "/rdv.html" },
+    { "source": "/rdv/:code([A-Za-z0-9_-]{1,40})", "destination": "/rdv" },
     { "source": "/:code([A-Za-z0-9_-]{1,40})", "destination": "/" }
   ],
   "headers": [
